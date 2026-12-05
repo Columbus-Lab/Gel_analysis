@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below and this repository."
+type: software
+title: "Gel analysis code for LPS co-purification and thermal stability of outer membrane proteins (OmpA, Opa60, OpaD)"
+authors:
+  - family-names: McDermott
+    given-names: Connor
+    affiliation: "Department of Chemistry, University of Virginia"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Nguyen
+    given-names: Dinh Tram Anh
+    affiliation: "Department of Chemistry, University of Virginia"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Belcher-Dufrisne
+    given-names: Meagan
+    affiliation: "Department of Chemistry, University of Virginia"   # confirm affiliation (dagger in author list)
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Columbus
+    given-names: Linda
+    affiliation: "Department of Chemistry, University of Virginia"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/Columbus-Lab/Gel_analysis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-05"   # update to the release date
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+preferred-citation:
+  type: article
+  title: "Outer Membrane Insertion and Lipopolysaccharide Co-Purification Enhance the β-Barrel Stability of Recombinant Outer Membrane Proteins"
+  authors:
+    - family-names: McDermott
+      given-names: Connor
+    - family-names: Nguyen
+      given-names: Dinh Tram Anh
+    - family-names: Belcher-Dufrisne
+      given-names: Meagan
+    - family-names: Columbus
+      given-names: Linda
+  journal: "[JOURNAL]"
+  year: 2026
+  # doi: "[ARTICLE DOI]"
