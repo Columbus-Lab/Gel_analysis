@@ -1,4 +1,9 @@
-.DS_Store
+# gel images come from the deposited archives, not from this repository
+images/*
+!images/README.txt
+
+# overlay plots from suggest_settings.py --plots
+results/check_*.png
+
 __pycache__/
-images/*.png
-!images/.gitkeep
+*.pyc
