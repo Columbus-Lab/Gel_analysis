@@ -23,7 +23,9 @@ repository-code: "https://github.com/Columbus-Lab/Gel_analysis"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-05"   # update to the release date
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+# doi: "10.5281/zenodo.24898786"   
+Repository of raw gel images
+# doi: "10.5281/zenodo.24877709"
 preferred-citation:
   type: article
   title: "Outer Membrane Insertion and Lipopolysaccharide Co-Purification Enhance the β-Barrel Stability of Recombinant Outer Membrane Proteins"
