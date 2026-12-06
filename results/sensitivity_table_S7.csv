@@ -1,0 +1,577 @@
+variant,level,gel,protein,sample,time_min,percent_unfolded,difference
+without_broad_peak,lane,CC1,OpaD,ClearColi,0,17.8483,0.0
+without_broad_peak,lane,CC1,OpaD,ClearColi,5,14.4398,0.0
+without_broad_peak,lane,CC1,OpaD,ClearColi,15,6.461,0.0
+without_broad_peak,lane,CC1,OpaD,ClearColi,30,8.3874,0.0
+without_broad_peak,lane,CC1,OpaD,ClearColi,60,33.8484,0.0
+without_broad_peak,lane,CC1,OpaD,ClearColi,90,66.7004,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,0,20.5439,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,5,12.8384,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,15,10.8133,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,30,11.5536,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,60,40.165,0.0
+without_broad_peak,lane,CC2,OpaD,ClearColi,90,69.1162,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,0,21.4125,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,5,6.6064,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,15,7.1612,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,30,9.7542,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,60,65.3673,0.0
+without_broad_peak,lane,CC3,OpaD,ClearColi,90,95.0592,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),0,0.0276,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),5,0.0,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),15,0.0,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),30,0.0,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),60,0.0,0.0
+without_broad_peak,lane,HM1,OpaD,HMS174(DE3),90,92.9104,0.04
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),0,0.0,0.0
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),5,0.0,0.0
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),15,0.0,-1.91
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),30,0.8981,-3.22
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),60,7.7462,-2.25
+without_broad_peak,lane,HM2,OpaD,HMS174(DE3),90,79.4016,0.0
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),0,6.6808,-1.03
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),5,1.7009,-1.09
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),15,1.4383,-1.62
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),30,6.4633,-1.6
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),60,23.4202,0.0
+without_broad_peak,lane,HM3,OpaD,HMS174(DE3),90,90.0139,0.0
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),0,9.6975,-1.75
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),5,9.2954,-1.57
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),15,45.8752,-0.24
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),30,49.0694,-0.14
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),60,57.5143,0.0
+without_broad_peak,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),90,49.4365,0.0
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),0,0.0,0.0
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),5,21.297,-0.14
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),15,34.4809,0.0
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),30,41.9476,0.0
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),60,61.6285,0.0
+without_broad_peak,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),90,41.4792,0.0
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),0,4.3866,-0.95
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),5,21.7353,-0.97
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),15,45.7852,0.0
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),30,63.9236,0.0
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),60,62.2018,0.0
+without_broad_peak,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),90,46.8143,0.0
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),0,3.0165,-1.81
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),5,2.8407,-2.11
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),15,5.3124,-1.84
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),30,7.4216,-1.98
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),60,12.9327,-0.34
+without_broad_peak,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),90,14.6285,-0.47
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),0,5.5985,0.0
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),5,2.1606,0.0
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),15,1.8585,-0.15
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),30,1.4401,0.0
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),60,1.8585,0.0
+without_broad_peak,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),90,3.9023,0.0
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),0,0.0,-6.66
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),5,0.0,0.0
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),15,0.0,0.0
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),30,0.0,0.0
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),60,0.0,0.0
+without_broad_peak,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),90,0.0,-1.69
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),0,9.2818,0.0
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),5,10.9724,0.0
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),15,13.4026,0.0
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),30,17.0267,0.0
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),60,38.7612,0.0
+without_broad_peak,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),90,51.2186,0.0
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),0,7.0836,-1.41
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),5,6.1655,0.0
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),15,4.4675,-0.72
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),30,6.395,0.0
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),60,39.3872,-0.01
+without_broad_peak,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),90,77.0577,0.0
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),0,7.5486,-0.88
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),5,3.0937,-1.45
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),15,2.6637,-2.44
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),30,5.8527,-0.47
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),60,41.6763,-0.07
+without_broad_peak,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),90,73.6439,0.1
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,0,26.7554,-0.35
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,5,81.992,0.0
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,15,79.3928,0.0
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,30,84.4512,0.0
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,60,76.8915,0.0
+without_broad_peak,lane,RF_OmpA1,OmpA,Refolded,90,65.6052,0.0
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,0,8.713,-1.72
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,5,38.9408,-0.61
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,15,75.4091,0.0
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,30,66.7236,0.0
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,60,61.6006,0.0
+without_broad_peak,lane,RF_OmpA2,OmpA,Refolded,90,63.5751,0.0
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,0,18.137,-1.14
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,5,35.9728,-1.06
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,15,71.7205,0.0
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,30,70.2375,0.0
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,60,56.9324,0.0
+without_broad_peak,lane,RF_OmpA3,OmpA,Refolded,90,62.4606,0.0
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,0,1.435,-1.08
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,5,6.2827,-0.62
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,15,9.8606,-1.26
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,30,11.563,-1.95
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,60,18.7689,-1.47
+without_broad_peak,lane,RF_Opa601,Opa60,Refolded,90,20.5416,-1.68
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,0,2.8883,-0.84
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,5,5.5865,-0.06
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,15,7.3164,-0.51
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,30,12.5235,0.0
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,60,18.9805,0.0
+without_broad_peak,lane,RF_Opa602,Opa60,Refolded,90,27.207,0.0
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,0,2.9057,-1.98
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,5,3.9498,-0.38
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,15,7.9474,-0.95
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,30,14.2096,-0.36
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,60,22.5516,-0.32
+without_broad_peak,lane,RF_Opa603,Opa60,Refolded,90,32.6237,-0.38
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,0,15.0813,0.0
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,5,35.5671,0.0
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,15,43.7823,0.0
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,30,56.1144,0.0
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,60,70.2367,0.0
+without_broad_peak,lane,RF_OpaD1,OpaD,Refolded,90,81.9425,0.0
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,0,7.6366,-1.54
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,5,16.0132,-0.55
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,15,31.7537,0.0
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,30,58.177,0.0
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,60,71.8298,0.0
+without_broad_peak,lane,RF_OpaD2,OpaD,Refolded,90,85.9272,0.0
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,0,9.0306,-1.4
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,5,21.4103,0.0
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,15,42.3179,0.0
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,30,50.6933,0.0
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,60,61.4966,0.0
+without_broad_peak,lane,RF_OpaD3,OpaD,Refolded,90,81.4364,0.0
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),0,4.69,-0.9
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),5,17.44,-0.9
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),15,42.05,-0.08
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),30,51.65,-0.04
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),60,60.45,0.0
+without_broad_peak,group_mean,,OmpA,OM-extracted BL21(DE3),90,45.91,0.0
+without_broad_peak,group_mean,,OmpA,Refolded,0,17.87,-1.07
+without_broad_peak,group_mean,,OmpA,Refolded,5,52.3,-0.56
+without_broad_peak,group_mean,,OmpA,Refolded,15,75.51,0.0
+without_broad_peak,group_mean,,OmpA,Refolded,30,73.8,0.0
+without_broad_peak,group_mean,,OmpA,Refolded,60,65.14,0.0
+without_broad_peak,group_mean,,OmpA,Refolded,90,63.88,0.0
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),0,2.87,-2.82
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),5,1.67,-0.7
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),15,2.39,-0.66
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),30,2.95,-0.66
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),60,4.93,-0.11
+without_broad_peak,group_mean,,Opa60,OM-extracted BL21(DE3),90,6.18,-0.72
+without_broad_peak,group_mean,,Opa60,Refolded,0,2.41,-1.3
+without_broad_peak,group_mean,,Opa60,Refolded,5,5.27,-0.36
+without_broad_peak,group_mean,,Opa60,Refolded,15,8.37,-0.91
+without_broad_peak,group_mean,,Opa60,Refolded,30,12.77,-0.76
+without_broad_peak,group_mean,,Opa60,Refolded,60,20.1,-0.6
+without_broad_peak,group_mean,,Opa60,Refolded,90,26.79,-0.69
+without_broad_peak,group_mean,,OpaD,ClearColi,0,19.93,0.0
+without_broad_peak,group_mean,,OpaD,ClearColi,5,11.29,0.0
+without_broad_peak,group_mean,,OpaD,ClearColi,15,8.15,0.0
+without_broad_peak,group_mean,,OpaD,ClearColi,30,9.9,0.0
+without_broad_peak,group_mean,,OpaD,ClearColi,60,46.46,0.0
+without_broad_peak,group_mean,,OpaD,ClearColi,90,76.96,0.0
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),0,2.24,-0.34
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),5,0.57,-0.36
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),15,0.48,-1.18
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),30,2.45,-1.61
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),60,10.39,-0.75
+without_broad_peak,group_mean,,OpaD,HMS174(DE3),90,87.44,0.01
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),0,7.97,-0.77
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),5,6.74,-0.49
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),15,6.84,-1.06
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),30,9.76,-0.16
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),60,39.94,-0.03
+without_broad_peak,group_mean,,OpaD,OM-extracted BL21(DE3),90,67.31,0.04
+without_broad_peak,group_mean,,OpaD,Refolded,0,10.58,-0.98
+without_broad_peak,group_mean,,OpaD,Refolded,5,24.33,-0.19
+without_broad_peak,group_mean,,OpaD,Refolded,15,39.28,0.0
+without_broad_peak,group_mean,,OpaD,Refolded,30,54.99,0.0
+without_broad_peak,group_mean,,OpaD,Refolded,60,67.85,0.0
+without_broad_peak,group_mean,,OpaD,Refolded,90,83.1,0.0
+without_slope,lane,CC1,OpaD,ClearColi,0,15.9309,-1.92
+without_slope,lane,CC1,OpaD,ClearColi,5,14.7468,0.31
+without_slope,lane,CC1,OpaD,ClearColi,15,6.6995,0.24
+without_slope,lane,CC1,OpaD,ClearColi,30,8.6562,0.27
+without_slope,lane,CC1,OpaD,ClearColi,60,34.1745,0.33
+without_slope,lane,CC1,OpaD,ClearColi,90,68.793,2.09
+without_slope,lane,CC2,OpaD,ClearColi,0,22.8254,2.28
+without_slope,lane,CC2,OpaD,ClearColi,5,11.7546,-1.08
+without_slope,lane,CC2,OpaD,ClearColi,15,9.5001,-1.31
+without_slope,lane,CC2,OpaD,ClearColi,30,13.5525,2.0
+without_slope,lane,CC2,OpaD,ClearColi,60,45.2452,5.08
+without_slope,lane,CC2,OpaD,ClearColi,90,75.554,6.44
+without_slope,lane,CC3,OpaD,ClearColi,0,21.6951,0.28
+without_slope,lane,CC3,OpaD,ClearColi,5,7.376,0.77
+without_slope,lane,CC3,OpaD,ClearColi,15,7.5137,0.35
+without_slope,lane,CC3,OpaD,ClearColi,30,10.663,0.91
+without_slope,lane,CC3,OpaD,ClearColi,60,68.1014,2.73
+without_slope,lane,CC3,OpaD,ClearColi,90,97.6332,2.57
+without_slope,lane,HM1,OpaD,HMS174(DE3),0,9.4307,9.4
+without_slope,lane,HM1,OpaD,HMS174(DE3),5,7.5365,7.54
+without_slope,lane,HM1,OpaD,HMS174(DE3),15,3.7306,3.73
+without_slope,lane,HM1,OpaD,HMS174(DE3),30,5.1613,5.16
+without_slope,lane,HM1,OpaD,HMS174(DE3),60,23.2308,23.23
+without_slope,lane,HM1,OpaD,HMS174(DE3),90,49.691,-43.17
+without_slope,lane,HM2,OpaD,HMS174(DE3),0,6.1163,6.12
+without_slope,lane,HM2,OpaD,HMS174(DE3),5,0.7585,0.76
+without_slope,lane,HM2,OpaD,HMS174(DE3),15,4.8363,2.93
+without_slope,lane,HM2,OpaD,HMS174(DE3),30,8.8026,4.68
+without_slope,lane,HM2,OpaD,HMS174(DE3),60,16.0767,6.08
+without_slope,lane,HM2,OpaD,HMS174(DE3),90,71.6824,-7.72
+without_slope,lane,HM3,OpaD,HMS174(DE3),0,4.8842,-2.82
+without_slope,lane,HM3,OpaD,HMS174(DE3),5,1.9635,-0.82
+without_slope,lane,HM3,OpaD,HMS174(DE3),15,0.0,-3.06
+without_slope,lane,HM3,OpaD,HMS174(DE3),30,5.4642,-2.6
+without_slope,lane,HM3,OpaD,HMS174(DE3),60,25.2889,1.87
+without_slope,lane,HM3,OpaD,HMS174(DE3),90,95.6623,5.65
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),0,12.3625,0.92
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),5,12.5652,1.7
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),15,46.8487,0.73
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),30,49.5837,0.38
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),60,57.4342,-0.08
+without_slope,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),90,49.4606,0.02
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),0,6.7949,6.79
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),5,24.67,3.23
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),15,35.9975,1.52
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),30,42.9764,1.03
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),60,61.0423,-0.59
+without_slope,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),90,41.9384,0.46
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),0,7.2779,1.95
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),5,23.8286,1.12
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),15,45.756,-0.03
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),30,63.5931,-0.33
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),60,61.96,-0.24
+without_slope,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),90,47.0237,0.21
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),0,4.9262,0.1
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),5,5.8882,0.93
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),15,8.5627,1.41
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),30,10.4121,1.01
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),60,14.9715,1.7
+without_slope,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),90,16.9839,1.88
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),0,5.7378,0.14
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),5,3.4867,1.33
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),15,3.5377,1.53
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),30,2.9277,1.49
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),60,3.7014,1.84
+without_slope,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),90,5.2058,1.3
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),0,5.5721,-1.08
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),5,0.0,0.0
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),15,0.0,0.0
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),30,0.0,0.0
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),60,0.9343,0.93
+without_slope,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),90,11.8624,10.17
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),0,9.2864,0.0
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),5,10.9919,0.02
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),15,13.4553,0.05
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),30,17.0516,0.02
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),60,38.7551,-0.01
+without_slope,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),90,50.9439,-0.27
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),0,7.6876,-0.81
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),5,7.7125,1.55
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),15,6.8587,1.67
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),30,8.5177,2.12
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),60,39.5251,0.13
+without_slope,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),90,77.1308,0.07
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),0,8.1113,-0.32
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),5,5.2327,0.69
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),15,5.681,0.58
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),30,7.4815,1.16
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),60,41.7935,0.05
+without_slope,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),90,74.4113,0.87
+without_slope,lane,RF_OmpA1,OmpA,Refolded,0,31.2327,4.12
+without_slope,lane,RF_OmpA1,OmpA,Refolded,5,78.5681,-3.42
+without_slope,lane,RF_OmpA1,OmpA,Refolded,15,77.0417,-2.35
+without_slope,lane,RF_OmpA1,OmpA,Refolded,30,82.3664,-2.08
+without_slope,lane,RF_OmpA1,OmpA,Refolded,60,75.9386,-0.95
+without_slope,lane,RF_OmpA1,OmpA,Refolded,90,65.1571,-0.45
+without_slope,lane,RF_OmpA2,OmpA,Refolded,0,11.3225,0.89
+without_slope,lane,RF_OmpA2,OmpA,Refolded,5,40.3096,0.76
+without_slope,lane,RF_OmpA2,OmpA,Refolded,15,74.4304,-0.98
+without_slope,lane,RF_OmpA2,OmpA,Refolded,30,66.1232,-0.6
+without_slope,lane,RF_OmpA2,OmpA,Refolded,60,61.3662,-0.23
+without_slope,lane,RF_OmpA2,OmpA,Refolded,90,63.4567,-0.12
+without_slope,lane,RF_OmpA3,OmpA,Refolded,0,19.4729,0.2
+without_slope,lane,RF_OmpA3,OmpA,Refolded,5,36.9731,-0.06
+without_slope,lane,RF_OmpA3,OmpA,Refolded,15,71.3226,-0.4
+without_slope,lane,RF_OmpA3,OmpA,Refolded,30,69.394,-0.84
+without_slope,lane,RF_OmpA3,OmpA,Refolded,60,56.9229,-0.01
+without_slope,lane,RF_OmpA3,OmpA,Refolded,90,61.0097,-1.45
+without_slope,lane,RF_Opa601,Opa60,Refolded,0,3.7789,1.26
+without_slope,lane,RF_Opa601,Opa60,Refolded,5,7.8289,0.93
+without_slope,lane,RF_Opa601,Opa60,Refolded,15,11.61,0.49
+without_slope,lane,RF_Opa601,Opa60,Refolded,30,13.8273,0.32
+without_slope,lane,RF_Opa601,Opa60,Refolded,60,19.7177,-0.52
+without_slope,lane,RF_Opa601,Opa60,Refolded,90,21.456,-0.77
+without_slope,lane,RF_Opa602,Opa60,Refolded,0,5.6523,1.93
+without_slope,lane,RF_Opa602,Opa60,Refolded,5,7.8127,2.17
+without_slope,lane,RF_Opa602,Opa60,Refolded,15,9.6114,1.79
+without_slope,lane,RF_Opa602,Opa60,Refolded,30,14.0551,1.53
+without_slope,lane,RF_Opa602,Opa60,Refolded,60,20.5862,1.61
+without_slope,lane,RF_Opa602,Opa60,Refolded,90,27.765,0.56
+without_slope,lane,RF_Opa603,Opa60,Refolded,0,6.7281,1.84
+without_slope,lane,RF_Opa603,Opa60,Refolded,5,8.2437,3.91
+without_slope,lane,RF_Opa603,Opa60,Refolded,15,10.9663,2.07
+without_slope,lane,RF_Opa603,Opa60,Refolded,30,17.3848,2.81
+without_slope,lane,RF_Opa603,Opa60,Refolded,60,25.2537,2.38
+without_slope,lane,RF_Opa603,Opa60,Refolded,90,33.8181,0.82
+without_slope,lane,RF_OpaD1,OpaD,Refolded,0,15.4564,0.38
+without_slope,lane,RF_OpaD1,OpaD,Refolded,5,35.5757,0.01
+without_slope,lane,RF_OpaD1,OpaD,Refolded,15,43.8473,0.06
+without_slope,lane,RF_OpaD1,OpaD,Refolded,30,55.9114,-0.2
+without_slope,lane,RF_OpaD1,OpaD,Refolded,60,69.9085,-0.33
+without_slope,lane,RF_OpaD1,OpaD,Refolded,90,81.9796,0.04
+without_slope,lane,RF_OpaD2,OpaD,Refolded,0,9.2015,0.02
+without_slope,lane,RF_OpaD2,OpaD,Refolded,5,17.1759,0.61
+without_slope,lane,RF_OpaD2,OpaD,Refolded,15,32.3594,0.61
+without_slope,lane,RF_OpaD2,OpaD,Refolded,30,57.1488,-1.03
+without_slope,lane,RF_OpaD2,OpaD,Refolded,60,71.2332,-0.6
+without_slope,lane,RF_OpaD2,OpaD,Refolded,90,86.3644,0.44
+without_slope,lane,RF_OpaD3,OpaD,Refolded,0,10.7848,0.36
+without_slope,lane,RF_OpaD3,OpaD,Refolded,5,22.0716,0.66
+without_slope,lane,RF_OpaD3,OpaD,Refolded,15,42.4787,0.16
+without_slope,lane,RF_OpaD3,OpaD,Refolded,30,50.3083,-0.38
+without_slope,lane,RF_OpaD3,OpaD,Refolded,60,61.1125,-0.38
+without_slope,lane,RF_OpaD3,OpaD,Refolded,90,80.6479,-0.79
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),0,8.81,3.22
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),5,20.35,2.01
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),15,42.87,0.74
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),30,52.05,0.36
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),60,60.15,-0.3
+without_slope,group_mean,,OmpA,OM-extracted BL21(DE3),90,46.14,0.23
+without_slope,group_mean,,OmpA,Refolded,0,20.68,1.74
+without_slope,group_mean,,OmpA,Refolded,5,51.95,-0.91
+without_slope,group_mean,,OmpA,Refolded,15,74.26,-1.25
+without_slope,group_mean,,OmpA,Refolded,30,72.63,-1.17
+without_slope,group_mean,,OmpA,Refolded,60,64.74,-0.4
+without_slope,group_mean,,OmpA,Refolded,90,63.21,-0.67
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),0,5.41,-0.28
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),5,3.12,0.75
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),15,4.03,0.98
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),30,4.45,0.84
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),60,6.54,1.5
+without_slope,group_mean,,Opa60,OM-extracted BL21(DE3),90,11.35,4.45
+without_slope,group_mean,,Opa60,Refolded,0,5.39,1.68
+without_slope,group_mean,,Opa60,Refolded,5,7.96,2.33
+without_slope,group_mean,,Opa60,Refolded,15,10.73,1.45
+without_slope,group_mean,,Opa60,Refolded,30,15.09,1.56
+without_slope,group_mean,,Opa60,Refolded,60,21.85,1.15
+without_slope,group_mean,,Opa60,Refolded,90,27.68,0.2
+without_slope,group_mean,,OpaD,ClearColi,0,20.15,0.22
+without_slope,group_mean,,OpaD,ClearColi,5,11.29,0.0
+without_slope,group_mean,,OpaD,ClearColi,15,7.9,-0.25
+without_slope,group_mean,,OpaD,ClearColi,30,10.96,1.06
+without_slope,group_mean,,OpaD,ClearColi,60,49.17,2.71
+without_slope,group_mean,,OpaD,ClearColi,90,80.66,3.7
+without_slope,group_mean,,OpaD,HMS174(DE3),0,6.81,4.23
+without_slope,group_mean,,OpaD,HMS174(DE3),5,3.42,2.49
+without_slope,group_mean,,OpaD,HMS174(DE3),15,2.86,1.2
+without_slope,group_mean,,OpaD,HMS174(DE3),30,6.48,2.42
+without_slope,group_mean,,OpaD,HMS174(DE3),60,21.53,10.39
+without_slope,group_mean,,OpaD,HMS174(DE3),90,72.35,-15.08
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),0,8.36,-0.38
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),5,7.98,0.75
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),15,8.67,0.77
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),30,11.02,1.1
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),60,40.02,0.05
+without_slope,group_mean,,OpaD,OM-extracted BL21(DE3),90,67.5,0.23
+without_slope,group_mean,,OpaD,Refolded,0,11.81,0.25
+without_slope,group_mean,,OpaD,Refolded,5,24.94,0.42
+without_slope,group_mean,,OpaD,Refolded,15,39.56,0.28
+without_slope,group_mean,,OpaD,Refolded,30,54.46,-0.53
+without_slope,group_mean,,OpaD,Refolded,60,67.42,-0.43
+without_slope,group_mean,,OpaD,Refolded,90,83.0,-0.1
+without_both,lane,CC1,OpaD,ClearColi,0,15.9309,-1.92
+without_both,lane,CC1,OpaD,ClearColi,5,14.7468,0.31
+without_both,lane,CC1,OpaD,ClearColi,15,6.6995,0.24
+without_both,lane,CC1,OpaD,ClearColi,30,8.6562,0.27
+without_both,lane,CC1,OpaD,ClearColi,60,34.1745,0.33
+without_both,lane,CC1,OpaD,ClearColi,90,68.793,2.09
+without_both,lane,CC2,OpaD,ClearColi,0,22.8254,2.28
+without_both,lane,CC2,OpaD,ClearColi,5,11.7546,-1.08
+without_both,lane,CC2,OpaD,ClearColi,15,9.5001,-1.31
+without_both,lane,CC2,OpaD,ClearColi,30,13.5525,2.0
+without_both,lane,CC2,OpaD,ClearColi,60,45.2452,5.08
+without_both,lane,CC2,OpaD,ClearColi,90,75.554,6.44
+without_both,lane,CC3,OpaD,ClearColi,0,21.6951,0.28
+without_both,lane,CC3,OpaD,ClearColi,5,7.376,0.77
+without_both,lane,CC3,OpaD,ClearColi,15,7.5137,0.35
+without_both,lane,CC3,OpaD,ClearColi,30,10.663,0.91
+without_both,lane,CC3,OpaD,ClearColi,60,68.1014,2.73
+without_both,lane,CC3,OpaD,ClearColi,90,97.6332,2.57
+without_both,lane,HM1,OpaD,HMS174(DE3),0,1.2386,1.21
+without_both,lane,HM1,OpaD,HMS174(DE3),5,0.6765,0.68
+without_both,lane,HM1,OpaD,HMS174(DE3),15,0.0,0.0
+without_both,lane,HM1,OpaD,HMS174(DE3),30,0.0,0.0
+without_both,lane,HM1,OpaD,HMS174(DE3),60,0.0,0.0
+without_both,lane,HM1,OpaD,HMS174(DE3),90,25.8282,-67.04
+without_both,lane,HM2,OpaD,HMS174(DE3),0,0.0,0.0
+without_both,lane,HM2,OpaD,HMS174(DE3),5,0.0,0.0
+without_both,lane,HM2,OpaD,HMS174(DE3),15,0.0,-1.91
+without_both,lane,HM2,OpaD,HMS174(DE3),30,0.5881,-3.53
+without_both,lane,HM2,OpaD,HMS174(DE3),60,3.0583,-6.94
+without_both,lane,HM2,OpaD,HMS174(DE3),90,66.7161,-12.69
+without_both,lane,HM3,OpaD,HMS174(DE3),0,4.8842,-2.82
+without_both,lane,HM3,OpaD,HMS174(DE3),5,1.9635,-0.82
+without_both,lane,HM3,OpaD,HMS174(DE3),15,0.0,-3.06
+without_both,lane,HM3,OpaD,HMS174(DE3),30,5.4642,-2.6
+without_both,lane,HM3,OpaD,HMS174(DE3),60,25.2889,1.87
+without_both,lane,HM3,OpaD,HMS174(DE3),90,95.6623,5.65
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),0,10.1428,-1.3
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),5,9.8545,-1.01
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),15,45.2175,-0.9
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),30,48.1814,-1.03
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),60,56.776,-0.74
+without_both,lane,OM_OmpA1,OmpA,OM-extracted BL21(DE3),90,49.0837,-0.35
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),0,1.5705,1.57
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),5,21.5913,0.15
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),15,34.1218,-0.36
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),30,41.0895,-0.86
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),60,60.2965,-1.33
+without_both,lane,OM_OmpA2,OmpA,OM-extracted BL21(DE3),90,40.9367,-0.54
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),0,5.311,-0.02
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),5,21.7905,-0.92
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),15,45.3277,-0.46
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),30,63.3074,-0.62
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),60,61.8373,-0.36
+without_both,lane,OM_OmpA3,OmpA,OM-extracted BL21(DE3),90,46.5133,-0.3
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),0,2.8707,-1.95
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),5,2.675,-2.28
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),15,5.0368,-2.11
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),30,7.3031,-2.1
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),60,12.5068,-0.77
+without_both,lane,OM_Opa601,Opa60,OM-extracted BL21(DE3),90,14.0261,-1.08
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),0,5.7378,0.14
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),5,2.0107,-0.15
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),15,1.687,-0.32
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),30,1.272,-0.17
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),60,1.5646,-0.29
+without_both,lane,OM_Opa602,Opa60,OM-extracted BL21(DE3),90,3.7228,-0.18
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),0,0.0,-6.66
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),5,0.0,0.0
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),15,0.0,0.0
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),30,0.0,0.0
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),60,0.0,0.0
+without_both,lane,OM_Opa603,Opa60,OM-extracted BL21(DE3),90,0.0,-1.69
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),0,9.2864,0.0
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),5,10.9919,0.02
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),15,13.4553,0.05
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),30,17.0516,0.02
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),60,38.7551,-0.01
+without_both,lane,OM_OpaD1,OpaD,OM-extracted BL21(DE3),90,50.6525,-0.57
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),0,7.6876,-0.81
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),5,5.916,-0.25
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),15,3.954,-1.24
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),30,5.6065,-0.79
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),60,38.8127,-0.59
+without_both,lane,OM_OpaD2,OpaD,OM-extracted BL21(DE3),90,77.1308,0.07
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),0,8.1113,-0.32
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),5,3.0359,-1.51
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),15,2.2041,-2.9
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),30,5.3024,-1.02
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),60,41.276,-0.47
+without_both,lane,OM_OpaD3,OpaD,OM-extracted BL21(DE3),90,74.4113,0.87
+without_both,lane,RF_OmpA1,OmpA,Refolded,0,25.7011,-1.41
+without_both,lane,RF_OmpA1,OmpA,Refolded,5,78.3368,-3.66
+without_both,lane,RF_OmpA1,OmpA,Refolded,15,76.1688,-3.22
+without_both,lane,RF_OmpA1,OmpA,Refolded,30,81.9189,-2.53
+without_both,lane,RF_OmpA1,OmpA,Refolded,60,75.7572,-1.13
+without_both,lane,RF_OmpA1,OmpA,Refolded,90,64.8614,-0.74
+without_both,lane,RF_OmpA2,OmpA,Refolded,0,9.3033,-1.13
+without_both,lane,RF_OmpA2,OmpA,Refolded,5,38.5376,-1.02
+without_both,lane,RF_OmpA2,OmpA,Refolded,15,74.1921,-1.22
+without_both,lane,RF_OmpA2,OmpA,Refolded,30,65.8804,-0.84
+without_both,lane,RF_OmpA2,OmpA,Refolded,60,61.1468,-0.45
+without_both,lane,RF_OmpA2,OmpA,Refolded,90,63.268,-0.31
+without_both,lane,RF_OmpA3,OmpA,Refolded,0,18.4972,-0.78
+without_both,lane,RF_OmpA3,OmpA,Refolded,5,35.7737,-1.26
+without_both,lane,RF_OmpA3,OmpA,Refolded,15,71.2065,-0.51
+without_both,lane,RF_OmpA3,OmpA,Refolded,30,68.9296,-1.31
+without_both,lane,RF_OmpA3,OmpA,Refolded,60,56.2675,-0.66
+without_both,lane,RF_OmpA3,OmpA,Refolded,90,61.9452,-0.52
+without_both,lane,RF_Opa601,Opa60,Refolded,0,1.3939,-1.12
+without_both,lane,RF_Opa601,Opa60,Refolded,5,6.1779,-0.72
+without_both,lane,RF_Opa601,Opa60,Refolded,15,9.6928,-1.43
+without_both,lane,RF_Opa601,Opa60,Refolded,30,11.3149,-2.19
+without_both,lane,RF_Opa601,Opa60,Refolded,60,18.6704,-1.57
+without_both,lane,RF_Opa601,Opa60,Refolded,90,20.4821,-1.74
+without_both,lane,RF_Opa602,Opa60,Refolded,0,2.7775,-0.95
+without_both,lane,RF_Opa602,Opa60,Refolded,5,5.1364,-0.51
+without_both,lane,RF_Opa602,Opa60,Refolded,15,6.7663,-1.06
+without_both,lane,RF_Opa602,Opa60,Refolded,30,11.9596,-0.56
+without_both,lane,RF_Opa602,Opa60,Refolded,60,18.2172,-0.76
+without_both,lane,RF_Opa602,Opa60,Refolded,90,26.5314,-0.68
+without_both,lane,RF_Opa603,Opa60,Refolded,0,2.5703,-2.31
+without_both,lane,RF_Opa603,Opa60,Refolded,5,3.4786,-0.85
+without_both,lane,RF_Opa603,Opa60,Refolded,15,7.0358,-1.86
+without_both,lane,RF_Opa603,Opa60,Refolded,30,13.2747,-1.3
+without_both,lane,RF_Opa603,Opa60,Refolded,60,21.1376,-1.73
+without_both,lane,RF_Opa603,Opa60,Refolded,90,31.0836,-1.92
+without_both,lane,RF_OpaD1,OpaD,Refolded,0,14.7339,-0.35
+without_both,lane,RF_OpaD1,OpaD,Refolded,5,35.1348,-0.43
+without_both,lane,RF_OpaD1,OpaD,Refolded,15,43.1495,-0.63
+without_both,lane,RF_OpaD1,OpaD,Refolded,30,55.7733,-0.34
+without_both,lane,RF_OpaD1,OpaD,Refolded,60,69.9085,-0.33
+without_both,lane,RF_OpaD1,OpaD,Refolded,90,81.9796,0.04
+without_both,lane,RF_OpaD2,OpaD,Refolded,0,7.2054,-1.98
+without_both,lane,RF_OpaD2,OpaD,Refolded,5,15.502,-1.07
+without_both,lane,RF_OpaD2,OpaD,Refolded,15,31.6579,-0.1
+without_both,lane,RF_OpaD2,OpaD,Refolded,30,56.8047,-1.37
+without_both,lane,RF_OpaD2,OpaD,Refolded,60,71.1517,-0.68
+without_both,lane,RF_OpaD2,OpaD,Refolded,90,86.3644,0.44
+without_both,lane,RF_OpaD3,OpaD,Refolded,0,8.5138,-1.91
+without_both,lane,RF_OpaD3,OpaD,Refolded,5,20.8277,-0.58
+without_both,lane,RF_OpaD3,OpaD,Refolded,15,41.6602,-0.66
+without_both,lane,RF_OpaD3,OpaD,Refolded,30,49.5617,-1.13
+without_both,lane,RF_OpaD3,OpaD,Refolded,60,60.6782,-0.82
+without_both,lane,RF_OpaD3,OpaD,Refolded,90,80.6351,-0.8
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),0,5.67,0.08
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),5,17.75,-0.59
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),15,41.56,-0.57
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),30,50.86,-0.83
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),60,59.64,-0.81
+without_both,group_mean,,OmpA,OM-extracted BL21(DE3),90,45.51,-0.4
+without_both,group_mean,,OmpA,Refolded,0,17.83,-1.11
+without_both,group_mean,,OmpA,Refolded,5,50.88,-1.98
+without_both,group_mean,,OmpA,Refolded,15,73.86,-1.65
+without_both,group_mean,,OmpA,Refolded,30,72.24,-1.56
+without_both,group_mean,,OmpA,Refolded,60,64.39,-0.75
+without_both,group_mean,,OmpA,Refolded,90,63.36,-0.52
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),0,2.87,-2.82
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),5,1.56,-0.81
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),15,2.24,-0.81
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),30,2.86,-0.75
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),60,4.69,-0.35
+without_both,group_mean,,Opa60,OM-extracted BL21(DE3),90,5.92,-0.98
+without_both,group_mean,,Opa60,Refolded,0,2.25,-1.46
+without_both,group_mean,,Opa60,Refolded,5,4.93,-0.7
+without_both,group_mean,,Opa60,Refolded,15,7.83,-1.45
+without_both,group_mean,,Opa60,Refolded,30,12.18,-1.35
+without_both,group_mean,,Opa60,Refolded,60,19.34,-1.36
+without_both,group_mean,,Opa60,Refolded,90,26.03,-1.45
+without_both,group_mean,,OpaD,ClearColi,0,20.15,0.22
+without_both,group_mean,,OpaD,ClearColi,5,11.29,0.0
+without_both,group_mean,,OpaD,ClearColi,15,7.9,-0.25
+without_both,group_mean,,OpaD,ClearColi,30,10.96,1.06
+without_both,group_mean,,OpaD,ClearColi,60,49.17,2.71
+without_both,group_mean,,OpaD,ClearColi,90,80.66,3.7
+without_both,group_mean,,OpaD,HMS174(DE3),0,2.04,-0.54
+without_both,group_mean,,OpaD,HMS174(DE3),5,0.88,-0.05
+without_both,group_mean,,OpaD,HMS174(DE3),15,0.0,-1.66
+without_both,group_mean,,OpaD,HMS174(DE3),30,2.02,-2.04
+without_both,group_mean,,OpaD,HMS174(DE3),60,9.45,-1.69
+without_both,group_mean,,OpaD,HMS174(DE3),90,62.74,-24.69
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),0,8.36,-0.38
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),5,6.65,-0.58
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),15,6.54,-1.36
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),30,9.32,-0.6
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),60,39.61,-0.36
+without_both,group_mean,,OpaD,OM-extracted BL21(DE3),90,67.4,0.13
+without_both,group_mean,,OpaD,Refolded,0,10.15,-1.41
+without_both,group_mean,,OpaD,Refolded,5,23.82,-0.7
+without_both,group_mean,,OpaD,Refolded,15,38.82,-0.46
+without_both,group_mean,,OpaD,Refolded,30,54.05,-0.94
+without_both,group_mean,,OpaD,Refolded,60,67.25,-0.6
+without_both,group_mean,,OpaD,Refolded,90,82.99,-0.11

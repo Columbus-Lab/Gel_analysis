@@ -1,0 +1,49 @@
+protein,sample,time_min,n,mean_percent_unfolded,sd_percent_unfolded
+OmpA,OM-extracted BL21(DE3),0,3,5.59,5.73
+OmpA,OM-extracted BL21(DE3),5,3,18.34,6.5
+OmpA,OM-extracted BL21(DE3),15,3,42.13,6.62
+OmpA,OM-extracted BL21(DE3),30,3,51.69,11.2
+OmpA,OM-extracted BL21(DE3),60,3,60.45,2.56
+OmpA,OM-extracted BL21(DE3),90,3,45.91,4.05
+OmpA,Refolded,0,3,18.94,8.34
+OmpA,Refolded,5,3,52.86,25.26
+OmpA,Refolded,15,3,75.51,3.84
+OmpA,Refolded,30,3,73.8,9.39
+OmpA,Refolded,60,3,65.14,10.44
+OmpA,Refolded,90,3,63.88,1.59
+Opa60,OM-extracted BL21(DE3),0,3,5.69,0.92
+Opa60,OM-extracted BL21(DE3),5,3,2.37,2.48
+Opa60,OM-extracted BL21(DE3),15,3,3.05,3.69
+Opa60,OM-extracted BL21(DE3),30,3,3.61,5.07
+Opa60,OM-extracted BL21(DE3),60,3,5.04,7.19
+Opa60,OM-extracted BL21(DE3),90,3,6.9,7.19
+Opa60,Refolded,0,3,3.71,1.18
+Opa60,Refolded,5,3,5.63,1.29
+Opa60,Refolded,15,3,9.28,1.68
+Opa60,Refolded,30,3,13.53,1.02
+Opa60,Refolded,60,3,20.7,1.98
+Opa60,Refolded,90,3,27.48,5.39
+OpaD,ClearColi,0,3,19.93,1.86
+OpaD,ClearColi,5,3,11.29,4.14
+OpaD,ClearColi,15,3,8.15,2.34
+OpaD,ClearColi,30,3,9.9,1.59
+OpaD,ClearColi,60,3,46.46,16.68
+OpaD,ClearColi,90,3,76.96,15.72
+OpaD,HMS174(DE3),0,3,2.58,4.44
+OpaD,HMS174(DE3),5,3,0.93,1.61
+OpaD,HMS174(DE3),15,3,1.66,1.55
+OpaD,HMS174(DE3),30,3,4.06,4.03
+OpaD,HMS174(DE3),60,3,11.14,11.75
+OpaD,HMS174(DE3),90,3,87.43,7.09
+OpaD,OM-extracted BL21(DE3),0,3,8.74,0.47
+OpaD,OM-extracted BL21(DE3),5,3,7.23,3.34
+OpaD,OM-extracted BL21(DE3),15,3,7.9,4.77
+OpaD,OM-extracted BL21(DE3),30,3,9.92,6.16
+OpaD,OM-extracted BL21(DE3),60,3,39.97,1.57
+OpaD,OM-extracted BL21(DE3),90,3,67.27,14.01
+OpaD,Refolded,0,3,11.56,3.11
+OpaD,Refolded,5,3,24.52,9.87
+OpaD,Refolded,15,3,39.28,6.56
+OpaD,Refolded,30,3,54.99,3.87
+OpaD,Refolded,60,3,67.85,5.56
+OpaD,Refolded,90,3,83.1,2.46
